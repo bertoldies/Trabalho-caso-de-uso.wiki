@@ -1,14 +1,14 @@
-#CADASTRO DE ALUNO
+### CADASTRO DE ALUNO
 
-### DESCRIÇÃO
+## DESCRIÇÃO
 {Criar um cadastro do aluno com seus dados de identificação}
-### ATORES
+## ATORES
 1. {Secretaria}
 
-### PRÉ-CONDIÇÕES
+## PRÉ-CONDIÇÕES
 1. {Cadastrar o aluno}
 
-### FLUXO PRINCIPAL
+## FLUXO PRINCIPAL
 1. {O usuário efetua seu login de acesso}
 2. {Acessar o modulo de cadastros >> cadastro de aluno}
 3. {Clicar no botão incluir}
@@ -18,7 +18,7 @@
 7. {Sistema exibe uma mensagem " Cadastro efetuado com sucesso"
 8. {Com o cadastro efetuado o sistema gera um numero de matricula automático para o aluno}
 
-### FLUXO ALTERNATIVOS
+## FLUXO ALTERNATIVOS
 1.**{CPF em duplicidade}**
     1.1 {Sistema valida a regra de negócio RN1}
     1.2 {Sistema mostra uma mensagem informando a duplicidade e encaminha o usuário para o cadastro já existente}
@@ -29,7 +29,7 @@
     3.1 {Sistema valida a regra de negócio RN3}
     3.2 {Sistema valida se os campos obrigatórios estão preenchidos e não efetua o cadastro até serem validados}
 
-### ESTRUTURA DE DADOS
+## ESTRUTURA DE DADOS
 **{ALUNOS}**
 1. {NOME}
 2. {CPF}
@@ -38,7 +38,7 @@
 5. {RESPONSÁVEL}
 6. {TELEFONE
 
-### REGRAS DE NEGÓCIO
+## REGRAS DE NEGÓCIO
 (RN1) {Validar CPF do aluno}
 1. {O sistema não permitirá cadastro de CPF em duplicidade}
 
