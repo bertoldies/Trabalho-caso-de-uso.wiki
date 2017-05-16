@@ -1,13 +1,17 @@
 # TITULO
 
 ### NOME
-{nome}
+{Sistema Academico}
 
 ### DESCRIÇÃO
-{descrição}
+{Sistema para cadastros e gerenciamento de matriculas de alunos}
 ### ATORES
-1. {ator 1}
-2. {ator 2}
+1. {Secretaria}
+2. {Analista Financeiro}
+3. {Gerente Financeiro}
+4. {Operador de Caixa}
+5. {Professor}
+6. {Aluno}
 
 ### PRÉ-CONDIÇÕES
 1. {pré-condições}
