@@ -6,7 +6,7 @@
 1. {Secretaria}
 
 ## PRÉ-CONDIÇÕES
-1. {Cadastrar o aluno}
+1. {??????????}
 
 ## FLUXO PRINCIPAL
 1. {O usuário efetua seu login de acesso}
