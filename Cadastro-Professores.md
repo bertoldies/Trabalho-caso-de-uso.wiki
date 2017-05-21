@@ -22,6 +22,7 @@ Criar um cadastro do professor com seus dados de identificação
 1.**CPF em duplicidade**
     1.1 Sistema valida a regra de negócio RN1
     1.2 Sistema mostra uma mensagem informando a duplicidade e encaminha o usuário para o cadastro já existente
+
 2.**Campos Obrigatórios**
     3.1 Sistema valida a regra de negócio RN2
     3.2 Sistema valida se os campos obrigatórios estão preenchidos e não efetua o cadastro até serem validados
