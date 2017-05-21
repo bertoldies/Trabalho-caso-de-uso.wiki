@@ -1,6 +1,6 @@
-##Sistema Acadêmico
+#  **Sistema Acadêmico**
 
-### Cadastros
+## Cadastros
 
 [Cadastro Alunos](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Alunos)
 
