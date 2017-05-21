@@ -1,5 +1,3 @@
-# **CADASTRO DO RESPONSÁVEL**
-
 ## DESCRIÇÃO
 Criar um cadastro do responsável pelo aluno com suas identificações 
 ## ATORES
@@ -22,6 +20,7 @@ Criar um cadastro do responsável pelo aluno com suas identificações
 1.**CPF em duplicidade para o mesmo aluno**
     1.1 Sistema valida a regra de negócio RN1
     1.2 Sistema mostra uma mensagem informando a duplicidade e verifica se o cadastro é responsável pelo mesmo aluno, caso seja um aluno diferente, o usuário precisará atribuidor somente o código cadastro ao novo aluno.
+
 2.**Campos Obrigatórios**
     3.1 Sistema valida a regra de negócio RN2
     3.2 Sistema valida se os campos obrigatórios estão preenchidos e não efetua o cadastro até serem validados
