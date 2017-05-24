@@ -11,3 +11,9 @@
 [Cadastro da Turma](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Turma)
 
 [Cadastro do Responsável](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-do-respons%C3%A1vel)
+
+## Acadêmico
+
+## Financeiro
+
+##
