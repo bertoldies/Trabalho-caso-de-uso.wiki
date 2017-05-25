@@ -13,7 +13,7 @@ Criar um cadastro das turmas com suas identificações
 1. O usuário efetua seu login de acesso
 2. Acessar o modulo de cadastros >> cadastro de turmas
 3. Clicar no botão incluir
-4. Será apresentado ao usuário um tela onde será necessário preencher os seguintes dados: CÓDIGO DA TURMA, CURSO, PROFESSORES, DEPARTAMENTO, DESCRIÇÃO, DISCIPLINAS E ALUNOS.
+4. Será apresentado ao usuário um tela onde será necessário preencher os seguintes dados: CÓDIGO DA TURMA, CURSO, PROFESSORES, DEPARTAMENTO, DESCRIÇÃO, ANO, LETIVO DISCIPLINAS E ALUNOS.
 5. O usuário deve clicar em SALVAR, após preencher todos os campos
 6. O sistema irá validar as informações de acordo com as regras: RN1 e RN2.
 7. Sistema exibe uma mensagem " Cadastro efetuado com sucesso"
@@ -37,6 +37,7 @@ Criar um cadastro das turmas com suas identificações
 5. DESCRIÇÃO
 6. DISCIPLINAS
 7. ALUNOS
+8. ANO LETIVO
 
 ## REGRAS DE NEGÓCIO
 (RN1) Validar código da turma, verificar duplicidade
