@@ -25,6 +25,7 @@ Visualizar histórico financeiro do aluno
 
 ## FLUXO ALTERNATIVOS
 1. **Fluxo alternativo - passo 6**
+
 1.1 Se a data selecionado não for valida com a data de enturmação, o sistema apresentará uma mensagem de erro e retornará para tela de seleção de datas.
 
 
