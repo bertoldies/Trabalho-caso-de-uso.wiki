@@ -32,12 +32,13 @@ Efetuar a inclusão de um aluno em uma turma
     1.2 Sistema exibe mensagem " Limite Ultrapassado"
     1.3 Sistema NÃO efetua a enturmação
 
-2.**  **
-    2.1 
-    2.2 
-3.****
-    3.1 
-    3.2 
+2.**Fluxo alternativo - passo 9**
+    2.1 Mostrará uma mensagem " Aluno com débito na Biblioteca"
+    2.2 Usuário deverá cancelar a ação
+    
+3.**Fluxo alternativo - passo 9**
+    3.1 Mostrará uma mensagem " Aluno com débito financeiro"
+    3.2 Usuário deverá cancelar a ação
 
 ## ESTRUTURA DE DADOS
 **ENTURMAÇÃO**
