@@ -16,7 +16,17 @@
 
 [Enturmar Aluno](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Enturmar-Aluno)
 
+[Cancelar Enturmação](Cancelar-Enturmação)
+
+[Digitar Nota de Avaliação](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Digitar-Nota-de-Avalia%C3%A7%C3%A3o)
+
 
 ## Financeiro
+
+[Gerar Mensalidades](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Gerar-Mensalidades)
+
+[Ficha Financeira do Aluno](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Ficha-Financeira-do-Aluno)
+
+[Imprimir Boleto](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Imprimir-Boleto)
 
 ##
