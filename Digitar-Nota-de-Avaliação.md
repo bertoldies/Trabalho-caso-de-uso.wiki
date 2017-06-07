@@ -9,8 +9,8 @@ Digitar nota de avaliações no diário
 ## PRÉ-CONDIÇÕES
 1. [Cadastrar Aluno](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Alunos)
 2. [Cadastrar Turma](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Turma).
-3. [Cadastrar Professores](Cadastro Professores)
-4. [Enturmação](Enturmar Aluno)
+3. [Cadastrar Professores](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Professores)
+4. [Enturmação](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Enturmar-Aluno)
 
 ## FLUXO PRINCIPAL
 
@@ -32,10 +32,10 @@ Digitar nota de avaliações no diário
     
 ## ESTRUTURA DE DADOS
 **DIGITAR NOTA DE AVALIAÇÃO**
-1. [TURMA](Cadastro-Turma)
-2. [ALUNO](Cadastro-Alunos)
-3. [ENTURMAÇÃO](Enturmar Aluno)
-4. [PROFESSOR](Cadastro Professores)
+1. [TURMA](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Turma)
+2. [ALUNO](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Alunos)
+3. [ENTURMAÇÃO](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Enturmar-Aluno)
+4. [PROFESSOR](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Professores)
 
 ## REGRAS DE NEGÓCIO
 (RN1) Validar nota do aluno
