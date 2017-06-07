@@ -7,7 +7,7 @@ Efetuar o cancelamento da enturmação do aluno
 1. Secretaria
 
 ## PRÉ-CONDIÇÕES
-1. [Enturmar Aluno]
+1. [Enturmar Aluno](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Enturmar-Aluno)
 
 ## FLUXO PRINCIPAL
 
@@ -19,40 +19,22 @@ Efetuar o cancelamento da enturmação do aluno
 6. Sistema exibe tela de consulta de alunos naquele curso
 7. Usuário seleciona aluno(s) desejado e clica no botão cancelar
 8. Validar (RN1)
-9. Validar (RN2)
-10. Validar (RN3)
-11. Sistema fecha tela de consulta
-12. Sistema vai atualizar tela de enturmação
-13. Sistema atualiza total de alunos matriculados
+9. Sistema mostra uma tela de confirmação
+10. Confirmando o cancelamento sistema mostra um mensagem " Aluno cancelado"
+
 
 ## FLUXO ALTERNATIVOS
 1.**Fluxo alternativo - passo 8**
-    1.1 Usuário seleciona mais aluno que é permitido no cadastro de turma
-    1.2 Sistema exibe mensagem " Limite Ultrapassado"
-    1.3 Sistema NÃO efetua a enturmação
-
-2.**  **
-    2.1 
-    2.2 
-3.****
-    3.1 
-    3.2 
+    1.1 Se o aluno tiver pendencias financeiras o sistema mostrará uma mensagem " Aluno com pendencias financeiras"
+    1.2 O usuário irá cancelar a ação.
 
 ## ESTRUTURA DE DADOS
-**ENTURMAÇÃO**
+**CANCELAR ENTURMAÇÃO**
 1. [TURMA](Cadastro-Turma)
 2. [ALUNO](Cadastro-Alunos)
-3. DATA
-4. FUNCIONÁRIO
+3. FUNCIONÁRIO
 
 
 ## REGRAS DE NEGÓCIO
-(RN1) Validar limite de alunos por turma,
-1. Sistema deve consultar o limite de alunos por turma
-2. Se o limite for ultrapassado , não permitir enturmação
-
-(RN2) Validar dependências da biblioteca
-1. Sistema não deve permitir enturmação de alunos que possuam debito na biblioteca
-
-(RN3) Validar dependências financeiras
-1. Sistema não deve permitir enturmação de alunos que possuam debito financeiro
+(RN1) Validar Pendências financeiras
+1. Sistema não deve permitir Cancelamento de alunos que possuam debito financeiro
