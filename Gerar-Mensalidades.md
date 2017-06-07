@@ -26,6 +26,7 @@ Gerar mensalidades do ano letivo do aluno
 
 ## FLUXO ALTERNATIVOS
 1.**Fluxo alternativo - passo 7**
+
     1.1 Se o aluno tiver débito financeiros será necessário permissão da gerencia para emitir boletos atrasados atualizados
 
 ## ESTRUTURA DE DADOS
