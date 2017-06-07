@@ -1,24 +1,23 @@
 
 
 ## DESCRIÇÃO
-Efetuar a inclusão de um aluno em uma turma
+Efetuar o cancelamento da enturmação do aluno
 
 ## ATORES
 1. Secretaria
 
 ## PRÉ-CONDIÇÕES
-1. [Cadastrar Aluno](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Alunos)
-2. [Cadastrar Turma](https://github.com/bertoldies/Trabalho-caso-de-uso/wiki/Cadastro-Turma).
+1. [Enturmar Aluno]
 
 ## FLUXO PRINCIPAL
 
 1. Usuário acessa a tela de enturmação
 2. Sistema a seleção de turmas ( apenas do ano letivo atual)
 3. Usuário seleciona turma desejada
-4. Exibir alunos já enturmados se houver
+4. Exibir alunos já enturmados 
 5. Usuário seleciona consulta de alunos
 6. Sistema exibe tela de consulta de alunos naquele curso
-7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
+7. Usuário seleciona aluno(s) desejado e clica no botão cancelar
 8. Validar (RN1)
 9. Validar (RN2)
 10. Validar (RN3)
